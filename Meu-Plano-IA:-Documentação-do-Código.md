@@ -9,6 +9,8 @@ Meu-Plano-IA/
 ├── README.md
 ├── assets/
 │   └── meu_plano_ia_logo.png
+│   └── meu_plano_ia_logo_branca.png
+│   └── meu_plano_ia_logo_branca_baner.png
 └── meu-plano-ia.py      # Arquivo principal da aplicação Gradio e lógica do projeto
 ```
 
